@@ -58,10 +58,11 @@ function SignUp(props) {
         }}
       >
         {err !== "" ? <div className={styles.err}>Invalid {err}</div> : null}
+        <h2 id="heading"><b>Claim Your Space</b></h2>
         <input
           className={styles.input}
           type="text"
-          placeholder="Enter you name"
+          placeholder="Enter your name"
           onChange={(e) => setName(e.target.value)}
         />
         <input
